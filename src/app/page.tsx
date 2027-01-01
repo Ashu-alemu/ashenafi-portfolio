@@ -2,6 +2,8 @@ import { ArrowDownRight, ArrowUpRight, Github, Linkedin, Mail } from "lucide-rea
 import { ParticleField } from "@/components/animations/ParticleField";
 import { Reveal } from "@/components/animations/Reveal";
 import { SiteHeader } from "@/components/layout/SiteHeader";
+import { ProjectShowcase } from "@/components/projects/ProjectShowcase";
+import { AgentLab } from "@/components/lab/AgentLab";
 
 export default function Home() {
   return <main className="site-shell">
@@ -26,7 +28,9 @@ export default function Home() {
 
     <section className="preview-section section-wrap" id="expertise"><Reveal><div className="section-heading"><p className="section-kicker">/ 02 — What I bring</p><span className="heading-note">Selected capabilities</span></div></Reveal><div className="capability-grid"><Reveal delay={0.05}><article><span className="cap-number">01</span><h3>Full-stack<br /><em>development</em></h3><p>Thoughtful frontends, dependable backends, and the connective tissue that makes a product feel whole.</p></article></Reveal><Reveal delay={0.12}><article><span className="cap-number">02</span><h3>AI &amp; agentic<br /><em>systems</em></h3><p>Practical intelligence through retrieval, tools, workflows, and interfaces people can trust.</p></article></Reveal><Reveal delay={0.19}><article><span className="cap-number">03</span><h3>Product &amp;<br /><em>architecture</em></h3><p>Clear technical decisions that turn ambiguous ideas into maintainable, real-world products.</p></article></Reveal></div></section>
 
-    <section className="project-tease section-wrap" id="projects"><Reveal><div className="section-heading"><p className="section-kicker">/ 03 — Selected work</p><a className="text-link" href="#contact">View all projects <ArrowUpRight size={15} /></a></div></Reveal><Reveal delay={0.1} className="project-feature"><div><span className="project-index">01 / 02</span><h2>Document Archive<br /><em>Management System</em></h2><p>A Tauri desktop application for organizing, searching, and working with important documents.</p><div className="tag-row"><span>React</span><span>TypeScript</span><span>Rust</span><span>SQLite</span></div></div><div className="project-art"><span>Project visual<br />coming soon</span></div></Reveal></section>
+    <ProjectShowcase />
+
+    <AgentLab />
 
     <footer className="site-footer section-wrap" id="contact"><Reveal><p className="section-kicker">/ 04 — Start a conversation</p><h2>Have a problem worth<br /><em>solving?</em></h2><a className="footer-email" href="mailto:hello@ashenafi.dev">hello@ashenafi.dev <ArrowUpRight size={18} /></a><div className="footer-meta"><span>© {new Date().getFullYear()} Ashenafi</span><span>Built with intention</span></div></Reveal></footer>
   </main>;
